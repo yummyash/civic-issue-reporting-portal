@@ -1,0 +1,81 @@
+PS C:\Users\YASH PATIL\OneDrive\Desktop\civic> python yolo_api.py
+Using cache found in C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master
+YOLOv5  2025-3-15 Python-3.12.9 torch-2.6.0+cpu CPU
+Fusing layers...
+YOLOv5s summary: 213 layers, 7225885 parameters, 0 gradients, 16.4 GFLOPs
+Adding AutoShape...
+ * Serving Flask app 'yolo_api'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.142.57:5000
+Press CTRL+C to quit
+127.0.0.1 - - [19/Mar/2025 19:13:32] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:13:33] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:13:56] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:13:57] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:14:31] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:14:31] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:14:50] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:14:51] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:15:44] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:15:45] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:16:12] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:16:12] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:18:00] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:18:00] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:18:35] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:18:35] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:19:20] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:19:20] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:19:38] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:19:39] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:20:39] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:20:39] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:21:22] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:21:23] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:21:46] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:21:47] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:22:16] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:22:16] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:22:35] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:22:36] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:23:07] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:23:08] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [19/Mar/2025 19:23:21] "OPTIONS /detect HTTP/1.1" 200 -
+C:\Users\YASH PATIL/.cache\torch\hub\ultralytics_yolov5_master\models\common.py:894: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(autocast):
+127.0.0.1 - - [19/Mar/2025 19:23:22] "POST /detect HTTP/1.1" 200 -

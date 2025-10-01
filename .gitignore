@@ -1,0 +1,23 @@
+# Dependencies
+/node_modules
+/package-lock.json  # Often included, but can be ignored if only lockfile for node_modules
+
+# Python
+__pycache__
+*.pyc
+# Virtual Environments (if you use them)
+# venv/
+# .venv/
+
+# VS Code files
+.vscode/
+
+# Large models/data
+yolov5s.pt
+
+# Logs
+*.log
+
+# Operating System files
+.DS_Store
+Thumbs.db
